@@ -1,0 +1,12 @@
+-r requirements.txt
+
+# Notebook / EDA
+matplotlib>=3.7
+seaborn>=0.12
+jupyter>=1.0
+
+# Testing & linting
+pytest>=7.4
+pytest-cov>=4.1
+flake8>=6.1
+black>=23.9
