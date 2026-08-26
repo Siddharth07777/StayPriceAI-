@@ -3,7 +3,7 @@ import math
 import pandas as pd
 import pytest
 
-from src.Airbnb.pipelines.Prediction_Pipeline import CustomData, PredictPipeline
+from Prediction_Pipeline import CustomData, PredictPipeline
 
 VALID_SAMPLE = dict(
     property_type="Apartment",

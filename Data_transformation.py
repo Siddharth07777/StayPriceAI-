@@ -4,15 +4,15 @@ import pandas as pd
 import numpy as np
 
 from dataclasses import dataclass
-from src.Airbnb.exception import customexception
-from src.Airbnb.logger import logging
+from exception import customexception
+from logger import logging
 
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OrdinalEncoder, StandardScaler
 
-from src.Airbnb.utils.utils import save_object
+from utils import save_object
 
 
 @dataclass

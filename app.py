@@ -10,9 +10,9 @@ import os
 
 from flask import Flask, request, jsonify, render_template
 
-from src.Airbnb.exception import customexception
-from src.Airbnb.logger import logging
-from src.Airbnb.pipelines.Prediction_Pipeline import CustomData, PredictPipeline
+from exception import customexception
+from logger import logging
+from Prediction_Pipeline import CustomData, PredictPipeline
 
 app = Flask(__name__)
 

@@ -1,8 +1,8 @@
 import os
 import sys
 import pickle
-from src.Airbnb.logger import logging
-from src.Airbnb.exception import customexception
+from logger import logging
+from exception import customexception
 from sklearn.metrics import r2_score
 
 

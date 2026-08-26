@@ -1,14 +1,14 @@
 import os
 import sys
 import pandas as pd
-from src.Airbnb.logger import logging
-from src.Airbnb.exception import customexception
+from logger import logging
+from exception import customexception
 from sklearn.model_selection import train_test_split
 from dataclasses import dataclass
 from pathlib import Path
 
 # Project root, resolved relative to this file -> works on Windows/Linux/Mac/Docker
-BASE_DIR = Path(__file__).resolve().parents[3]
+BASE_DIR = Path(__file__).resolve().parent
 SOURCE_DATA_PATH = BASE_DIR / "Notebook_Experiments" / "Data" / "Airbnb_Data.csv"
 
 

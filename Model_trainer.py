@@ -1,11 +1,11 @@
 import os
 import sys
 from dataclasses import dataclass
-from src.Airbnb.logger import logging
+from logger import logging
 from catboost import CatBoostRegressor
-from src.Airbnb.utils.utils import save_object
-from src.Airbnb.exception import customexception
-from src.Airbnb.utils.utils import evaluate_model
+from utils import save_object
+from exception import customexception
+from utils import evaluate_model
 from sklearn.linear_model import LinearRegression, Ridge, Lasso, ElasticNet
 from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
 

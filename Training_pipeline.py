@@ -1,9 +1,9 @@
 import sys
-from src.Airbnb.components.Data_ingestion import DataIngestion
-from src.Airbnb.components.Data_transformation import DataTransformation
-from src.Airbnb.components.Model_trainer import ModelTrainer
-from src.Airbnb.exception import customexception
-from src.Airbnb.logger import logging
+from Data_ingestion import DataIngestion
+from Data_transformation import DataTransformation
+from Model_trainer import ModelTrainer
+from exception import customexception
+from logger import logging
 
 
 def run_training_pipeline():

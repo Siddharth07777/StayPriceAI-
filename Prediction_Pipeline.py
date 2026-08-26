@@ -1,9 +1,9 @@
 import os
 import sys
 import pandas as pd
-from src.Airbnb.logger import logging
-from src.Airbnb.utils.utils import load_object
-from src.Airbnb.exception import customexception
+from logger import logging
+from utils import load_object
+from exception import customexception
 
 
 class PredictPipeline:
